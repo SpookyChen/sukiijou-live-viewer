@@ -1,7 +1,7 @@
 // 日本滑雪場即時影像清單（由 tools/build_cams.py 產生）
-// 來源：snolio.ski 繁中鏡頭頁（2026-12-17 擷取）
+// 來源：snolio.ski 繁中鏡頭頁 + steep.jp（2026-12-17 擷取）
 // 欄位：g 大區、r 地區、s 雪場、n 鏡頭
-// t 類型：yt=YouTube 影片 id、ch=YouTube 頻道（播放頻道目前的直播）、frame=其他直播平台網址 u、img=定時更新照片網址 u（link 為官網）
+// t 類型：yt=YouTube 影片 id、ch=YouTube 頻道（播放頻道目前的直播）、frame=其他直播平台網址 u、img=定時更新照片網址 u（link 為官網）、link=外部連結 u
 window.CAMS_UPDATED = "2026-12-17";
 window.CAMS = [
   {"g": "北海道", "r": "札幌・小樽", "s": "小樽天狗山滑雪場", "n": "天狗山山頂", "t": "yt", "id": "4SW9YQI4lXQ"},
@@ -25,7 +25,7 @@ window.CAMS = [
   {"g": "北海道", "r": "二世谷・留壽都", "s": "新雪谷藻岩滑雪場", "n": "鏡頭 1", "t": "yt", "id": "SxplboqEXb4"},
   {"g": "北海道", "r": "二世谷・留壽都", "s": "新雪谷藻岩滑雪場", "n": "鏡頭 2", "t": "yt", "id": "nZ0cCQpWPqk"},
   {"g": "北海道", "r": "二世谷・留壽都", "s": "留壽都度假村", "n": "ウエストMt.", "t": "link", "u": "https://rusutsu.com/live-mountain-cams/"},
-  {"g": "北海道", "r": "空知・膽振・日高", "s": "Mount Racey 滑雪區", "n": "ゲレンデ（YouTube ライブ）", "t": "yt", "id": "ZnczI7D2i-Q"},
+  {"g": "北海道", "r": "空知・膽振・日高", "s": "Mount Racey 滑雪區", "n": "ゲレンデ（YouTube ライブ）", "t": "yt", "id": "hefKG9ODoEU"},
   {"g": "北海道", "r": "旭川・富良野", "s": "大雪山旭岳纜車", "n": "ライブカメラ", "t": "img", "u": "https://webcam.wakasagroup.com/asahidake_webcam_now.jpg", "link": "https://asahidake.hokkaido.jp/"},
   {"g": "北海道", "r": "旭川・富良野", "s": "Kamui Ski Links", "n": "現在の積雪の様子", "t": "frame", "u": "https://skiday.app/kZqeo91wlEjhcbAFKn7Y/869223046915003/embed"},
   {"g": "北海道", "r": "旭川・富良野", "s": "大雪山層雲峽黑岳滑雪場", "n": "黒岳ライブカメラ 黒岳山頂方面", "t": "yt", "id": "AZtMZlAMnKY"},
@@ -81,7 +81,6 @@ window.CAMS = [
   {"g": "群馬・栃木", "r": "栃木", "s": "亨特山鹽原滑雪場", "n": "キッズパーク", "t": "yt", "id": "G-mnIGA9-EQ"},
   {"g": "白馬", "r": "白馬", "s": "白馬科爾蒂納滑雪場", "n": "コルチナ（小谷村）", "t": "img", "u": "https://livecam-web.vill.otari.nagano.jp/pics/recent/cortinaL.jpg", "link": "https://info-otari.jp/live/"},
   {"g": "白馬", "r": "白馬", "s": "白馬岩岳山地度假村", "n": "HAKUBA MOUNTAIN HARBOR", "t": "frame", "u": "https://iwatake.panomax.com/"},
-  {"g": "白馬", "r": "白馬", "s": "白馬岩岳山地度假村", "n": "雪場", "t": "yt", "id": "ocZ1JFpZuaE"},
   {"g": "白馬", "r": "白馬", "s": "白馬八方尾根滑雪場", "n": "Camera 白馬八方尾根（黒菱／アルペンクワッド付近）", "t": "yt", "id": "21HCv58C99o"},
   {"g": "白馬", "r": "白馬", "s": "白馬八方尾根滑雪場", "n": "うさぎ平ゲレンデ", "t": "yt", "id": "9ej1bDX8Kd8"},
   {"g": "白馬", "r": "白馬", "s": "白馬八方尾根滑雪場", "n": "ゴンドラ乗り場", "t": "yt", "id": "hMY3VnL4Pyk"},
@@ -102,7 +101,6 @@ window.CAMS = [
   {"g": "白馬", "r": "白馬", "s": "栂池高原滑雪場", "n": "鐘の鳴る丘ゲレンデ", "t": "frame", "u": "https://skiday.app/Y2oE7beX4q7UrkXyQIx9/ZOnFf6zRy8AEphO7dA1q/embed"},
   {"g": "白馬", "r": "白馬", "s": "白馬 Sa 之 Saka", "n": "ゲレンデ", "t": "yt", "id": "XuxdWTzEn8s"},
   {"g": "白馬", "r": "白馬", "s": "白馬47冬季運動公園", "n": "Camera Hakuba47（ヘッダーのウェブカメラ）", "t": "yt", "id": "nzJj0EZxMqg"},
-  {"g": "白馬", "r": "白馬", "s": "白馬47冬季運動公園", "n": "滑雪場", "t": "yt", "id": "Qhwsztk9vVM"},
   {"g": "長野", "r": "志賀・北志賀・野澤", "s": "斑尾高原滑雪場", "n": "インフォメーションセンターから", "t": "img", "u": "https://madarao.jp/livecam/upload/Live-18.jpg", "link": "https://www.madarao.jp/winter/live-camera/"},
   {"g": "長野", "r": "志賀・北志賀・野澤", "s": "一之瀨家庭滑雪場", "n": "東館山山頂（志賀高原）", "t": "frame", "u": "https://skiday.app/gtfVvpbNWiUs9VUsNS6n/865036045485586/embed"},
   {"g": "長野", "r": "志賀・北志賀・野澤", "s": "熊之湯滑雪場", "n": "熊の湯スキー場", "t": "yt", "id": "n4G4iQTme1g"},
@@ -199,17 +197,13 @@ window.CAMS = [
   {"g": "山梨・北陸・東海", "r": "岐阜", "s": "鷲岳滑雪場", "n": "ゲレンデ全景", "t": "link", "u": "https://ski.washigatake.jp/condition/"},
   {"g": "山梨・北陸・東海", "r": "岐阜", "s": "鷲岳滑雪場", "n": "滑雪場", "t": "yt", "id": "FHA6fb8yGoI"},
   {"g": "山梨・北陸・東海", "r": "三重", "s": "御在所滑雪場", "n": "山頂ライブカメラ", "t": "img", "u": "https://www.gozaisho.co.jp/live/camera.jpg", "link": "https://www.gozaisho.co.jp/"},
-  {"g": "關西・中國・九州", "r": "滋賀", "s": "箱館山滑雪場", "n": "駐車場入口ライブカメラ", "t": "yt", "id": "Ms2PIvqvxI8"},
   {"g": "關西・中國・九州", "r": "滋賀", "s": "Biwa 湖 Valley", "n": "ライブカメラ", "t": "img", "u": "https://www.biwako-valley.com/cameradata/livecamera01.jpg", "link": "https://www.biwako-valley.com/w_season/livecamera"},
-  {"g": "關西・中國・九州", "r": "但馬・丹波", "s": "Up Kannabe 滑雪場", "n": "北壁・うえ野平ゲレンデ", "t": "yt", "id": "rau1bBjJXSY"},
-  {"g": "關西・中國・九州", "r": "但馬・丹波", "s": "Up Kannabe 滑雪場", "n": "みやの森ゲレンデ", "t": "yt", "id": "xFyKET53pXw"},
   {"g": "關西・中國・九州", "r": "但馬・丹波", "s": "奧神鍋滑雪場", "n": "ライブカメラ", "t": "ch", "id": "UCrA18Zp31cMr6954eC9-v_A"},
   {"g": "關西・中國・九州", "r": "但馬・丹波", "s": "Ojiro 滑雪場", "n": "ゲレンデNOW!", "t": "yt", "id": "U75D_W_c0TQ"},
   {"g": "關西・中國・九州", "r": "但馬・丹波", "s": "神鍋高原 萬場滑雪場", "n": "ライブカメラ", "t": "img", "u": "https://www.manba-ski.jp/livecamera/livecamera.jpg", "link": "https://www.manba-ski.jp/information/"},
-  {"g": "關西・中國・九州", "r": "但馬・丹波", "s": "Hyper Bowl 東鉢", "n": "ライブカメラ", "t": "yt", "id": "h2Fpyl0_8SI"},
   {"g": "關西・中國・九州", "r": "廣島", "s": "恐羅漢雪地公園", "n": "ロッジ前", "t": "yt", "id": "HBJp0uJtBO0"},
   {"g": "關西・中國・九州", "r": "廣島", "s": "恐羅漢雪地公園", "n": "ブナ坂・ヒエ畑ゲレンデ", "t": "yt", "id": "q8BkhRPnlb8"},
   {"g": "關西・中國・九州", "r": "廣島", "s": "恐羅漢雪地公園", "n": "恐羅漢ロッジ前 駐車場", "t": "img", "u": "https://www.osorakan.co.jp/livecamera/cam3_image.jpg", "link": "https://osorakan.co.jp/winter/live-camera/"},
-  {"g": "關西・中國・九州", "r": "廣島", "s": "Megahira 滑雪場", "n": "ライブカメラ", "t": "yt", "id": "YmHmoKWrti4"},
+  {"g": "關西・中國・九州", "r": "廣島", "s": "Megahira 滑雪場", "n": "ライブカメラ", "t": "yt", "id": "v5S-1UhXNaE"},
   {"g": "關西・中國・九州", "r": "大分", "s": "九重滑雪場", "n": "くじゅうゲレンデLIVE", "t": "yt", "id": "jxRJVW-FRUI"},
 ];
