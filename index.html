@@ -200,7 +200,7 @@ function renderGrid(){
   list = filtered();
   if (state.all) { playing.clear(); list.filter(isVideo).slice(0, MAX_ALL).forEach(c => playing.add(c.k)); }
   const resorts = new Set(list.map(c => c.s)).size;
-  $("count").textContent = `${list.length} 支鏡頭・${resorts} 個雪場`;
+  $("count").textContent = `${list.length} 支鏡頭・${resorts} 個雪場` + (window.CAMS_UPDATED ? `・清單更新 ${window.CAMS_UPDATED}` : "");
   if (!list.length) { $("main").innerHTML = '<p class="empty">沒有符合的鏡頭。</p>'; return; }
   const sections = state.region === "全部" && !state.q ? groups : [null];
   let i = 0;

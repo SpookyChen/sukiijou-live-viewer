@@ -2,6 +2,7 @@
 // 來源：snolio.ski 繁中鏡頭頁（2026-12-17 擷取）
 // 欄位：g 大區、r 地區、s 雪場、n 鏡頭
 // t 類型：yt=YouTube 影片 id、ch=YouTube 頻道（播放頻道目前的直播）、frame=其他直播平台網址 u、img=定時更新照片網址 u（link 為官網）
+window.CAMS_UPDATED = "2026-12-17";
 window.CAMS = [
   {"g": "北海道", "r": "札幌・小樽", "s": "小樽天狗山滑雪場", "n": "天狗山山頂", "t": "yt", "id": "4SW9YQI4lXQ"},
   {"g": "北海道", "r": "札幌・小樽", "s": "喜樂樂雪世界", "n": "キロロ ベースエリア", "t": "yt", "id": "q96NwhD6Lrw"},

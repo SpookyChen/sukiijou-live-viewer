@@ -42,9 +42,18 @@ def fetch(url, n=None):
     raise Transient("rate limited / timeout")
 
 
+BOT_CHECK = re.compile(r"confirm you.{0,20}not a bot|unusual traffic|consent\.youtube\.com", re.I)
+# 單次新增失效超過這個比例（或數量）就視為檢查環境出問題（例如被 YouTube 當成機器人），整批不寫入
+MAX_NEW_DEAD_RATIO = 0.15
+MAX_NEW_DEAD = 25
+
+
 def yt_page(path):
     time.sleep(GAP)
-    return fetch("https://www.youtube.com/" + path)[1]
+    h = fetch("https://www.youtube.com/" + path)[1]
+    if BOT_CHECK.search(h):
+        raise Transient("YouTube bot check / consent page")
+    return h
 
 
 def load():
@@ -108,9 +117,16 @@ def main():
             new_dead.append(f"{key}  # {c['s']} / {c['n']}  {note}")
         sys.stdout.flush()
 
+    print(f"\n{len(cams)} checked: {counts}, newly dead: {len(new_dead)}")
+    limit = min(MAX_NEW_DEAD, int(len(cams) * MAX_NEW_DEAD_RATIO))
+    if len(new_dead) > limit:
+        print(f"ABORT: {len(new_dead)} newly dead > limit {limit}; nothing written (likely blocked or network issue)")
+        sys.exit(2)
+    if counts["unknown"] > len(cams) * 0.5:
+        print(f"ABORT: {counts['unknown']} unknown (> 50%); nothing written")
+        sys.exit(3)
     open(DEAD, "w", encoding="utf-8").write("\n".join(old_dead + new_dead) + "\n")
     json.dump(repl, open(REPL, "w"), indent=1)
-    print(f"\n{len(cams)} checked: {counts}")
 
 
 if __name__ == "__main__":

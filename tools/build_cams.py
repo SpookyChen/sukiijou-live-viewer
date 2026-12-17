@@ -203,14 +203,28 @@ def main():
     if dead:
         print(f"removed {before - len(out)} dead streams listed in tools/dead.txt")
 
+    target = os.path.join(ROOT, "cams.js")
+    if os.path.exists(target):
+        prev = sum(1 for l in open(target, encoding="utf-8") if l.strip().startswith("{"))
+        if prev and len(out) < prev * 0.7:
+            print(f"ABORT: only {len(out)} cams vs {prev} before (< 70%); cams.js not changed (SNOLIO fetch failed?)")
+            sys.exit(2)
+
+    rows = ["  " + json.dumps(r, ensure_ascii=False) + "," for r in out]
+    old_rows = [l for l in open(target, encoding="utf-8").read().splitlines() if l.startswith("  {")] if os.path.exists(target) else []
+    if rows == old_rows:
+        print(f"no change ({len(out)} cams); cams.js left as is")
+        return
+    today = time.strftime("%Y-%m-%d")
     js = ["// 日本滑雪場即時影像清單（由 tools/build_cams.py 產生）",
-          "// 來源：snolio.ski 繁中鏡頭頁（2026-12-17 擷取）",
+          f"// 來源：snolio.ski 繁中鏡頭頁 + steep.jp（{today} 擷取）",
           "// 欄位：g 大區、r 地區、s 雪場、n 鏡頭",
-          "// t 類型：yt=YouTube 影片 id、ch=YouTube 頻道（播放頻道目前的直播）、frame=其他直播平台網址 u、img=定時更新照片網址 u（link 為官網）",
+          "// t 類型：yt=YouTube 影片 id、ch=YouTube 頻道（播放頻道目前的直播）、frame=其他直播平台網址 u、img=定時更新照片網址 u（link 為官網）、link=外部連結 u",
+          f'window.CAMS_UPDATED = "{today}";',
           "window.CAMS = ["]
-    js += ["  " + json.dumps(r, ensure_ascii=False) + "," for r in out]
+    js += rows
     js.append("];")
-    open(os.path.join(ROOT, "cams.js"), "w", encoding="utf-8").write("\n".join(js) + "\n")
+    open(target, "w", encoding="utf-8").write("\n".join(js) + "\n")
     kinds = {}
     for r in out:
         kinds[r["t"]] = kinds.get(r["t"], 0) + 1

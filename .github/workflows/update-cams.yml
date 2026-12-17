@@ -1,0 +1,64 @@
+# 每天自動更新鏡頭清單：重抓 SNOLIO → 檢查每支鏡頭 → 重建 cams.js → 有變動才 commit
+# 也可以在 GitHub 的 Actions 頁面手動執行（Run workflow）
+name: 更新鏡頭清單
+
+on:
+  schedule:
+    - cron: "0 21 * * *"   # 每天 06:00 日本時間（21:00 UTC）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-cams
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 重抓 SNOLIO 並建立清單
+        run: python3 tools/build_cams.py
+
+      - name: 檢查每支鏡頭（YouTube 有限流，約 30–60 分鐘）
+        # 偵測到被擋或失效數量異常時，腳本會中止且不寫入；這時保留原清單、不讓整個流程失敗
+        run: |
+          set +e
+          python3 tools/check_live.py | tee check.log
+          code=${PIPESTATUS[0]}
+          echo "check_live exit code: $code"
+          {
+            echo "## 鏡頭檢查結果"
+            grep -E '^[0-9]+ checked|^ABORT' check.log || true
+            echo
+            echo "<details><summary>失效與未知</summary>"
+            echo
+            echo '```'
+            grep -E '^(XX|\?|NEW)' check.log || echo "（無）"
+            echo '```'
+            echo "</details>"
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$code" -ne 0 ] && [ "$code" -ne 2 ] && [ "$code" -ne 3 ]; then exit "$code"; fi
+
+      - name: 套用檢查結果
+        run: python3 tools/build_cams.py
+
+      - name: 有變動才 commit
+        run: |
+          git add cams.js tools/dead.txt tools/replace.json
+          if git diff --cached --quiet; then
+            echo "清單沒有變動" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "自動更新鏡頭清單 $(date -u +%Y-%m-%d)"
+          git push

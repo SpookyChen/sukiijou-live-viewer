@@ -22,7 +22,17 @@
 
 ## 更新清單
 
-雪場直播常常重開、換影片 ID，建議雪季中每隔一陣子更新一次：
+### 自動（GitHub Actions）
+
+`.github/workflows/update-cams.yml` 每天 06:00（日本時間）自動跑一次：重抓 SNOLIO、檢查每支鏡頭、重建 `cams.js`，清單有變動才 commit，GitHub Pages 隨後自動更新。也可以到 repo 的 **Actions → 更新鏡頭清單 → Run workflow** 手動執行。每次的檢查結果會顯示在該次執行的摘要頁。
+
+保護機制：
+- 偵測到 YouTube 機器人驗證頁、或單次新增失效超過 15%（最多 25 支）、或超過一半鏡頭查不到時，檢查結果整批不寫入。
+- SNOLIO 抓到的鏡頭少於原本的 70% 時，不覆蓋 `cams.js`。
+
+### 手動
+
+雪場直播常常重開、換影片 ID，也可以在本機手動更新：
 
 ```bash
 rm -rf tools/.cache                 # 重抓 SNOLIO 最新頁面
