@@ -1,0 +1,7 @@
+tools/.cache/
+__pycache__/
+.DS_Store
+.claude/
+
+# 全域 gitignore 會排除 tools/，這裡改回來
+!tools/

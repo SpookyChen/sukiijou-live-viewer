@@ -1,0 +1,63 @@
+# 失效鏡頭（tools/check_live.py 產生）
+xUcJjqqYdNc  # 札幌國際滑雪場 / 山麓  UNPLAYABLE (channel UCvEoZXnlnqxP8ruGuJc2Elg has no new live)
+CoOcyDGA0AI  # 札幌國際滑雪場 / 24時間降雪量ライブカメラ  UNPLAYABLE (channel UCvEoZXnlnqxP8ruGuJc2Elg has no new live)
+m8W5HGisjgU  # 札幌藻岩山滑雪場 / ライブカメラ  UNPLAYABLE (channel UCACvvf1CcxTKH7bNa7jRH4A has no new live)
+BuYDYlNKMMw  # 新雪谷藻岩滑雪場 / ライブカメラ 1  UNPLAYABLE (channel UCYk_HtI6aOgC4V-T4QSKuOw has no new live)
+w-4UbwOZHLk  # 新雪谷藻岩滑雪場 / ライブカメラ 2  UNPLAYABLE (channel UCYk_HtI6aOgC4V-T4QSKuOw has no new live)
+ZI3L4mmGvHs  # 大雪山層雲峽黑岳滑雪場 / 黒岳ライブカメラ 層雲峡温泉街方面  UNPLAYABLE (channel UCU6bgk_6-Sfk1A9a4SlhAuA has no new live)
+qgFpyGRBN_o  # 大雪山層雲峽黑岳滑雪場 / 黒岳ライブカメラ②  UNPLAYABLE (channel UCU6bgk_6-Sfk1A9a4SlhAuA has no new live)
+UCQ3FItkewrMezAw5seQ-n9A  # 田澤湖滑雪場 / YouTube リアルタイム配信  channel has no stream
+13IigruhEXo  # Onikoube 滑雪場 / ライブカメラ  UNPLAYABLE (channel UCEn0Hi9JcImtXxqdEPPbfjQ has no new live)
+V8TKXajF0tM  # 絕景・猪苗代滑雪場 / スカイエリア  UNPLAYABLE (channel UC8AHDeJk9r2ko0f2LWp8h1A has no new live)
+qx4MNbRs33w  # 奧古那穗高滑雪場 / ゲレンデ（センターハウス前）  ERROR
+EOkHy9Eqdxs  # Katashina 高原滑雪場 / 正面ゲレンデ  ERROR
+stS7ubjiKR8  # Katashina 高原滑雪場 / チャイルドロッヂエリア  ERROR
+UpQfnGrjmQM  # 尾瀨岩鞍白色世界滑雪場 / 国体女子沢・リーゼン・エキスパートコース  UNPLAYABLE (channel UCy3hvyby69u7HAWTcUq6EzQ has no new live)
+4wYgmnaMAaY  # 尾瀨岩鞍白色世界滑雪場 / ロマンスコース・チャンピオンAコース  UNPLAYABLE (channel UCy3hvyby69u7HAWTcUq6EzQ has no new live)
+4Ygtyz67Iu4  # Mt . T by 星野度假村 / ライブカメラ  UNPLAYABLE (channel UCGohMl8EseTMaNo37hAssLA has no new live)
+cqvEOhOzN2o  # 丸沼高原滑雪場 / 標高1500m バイオレットコース  UNPLAYABLE (channel UCVh1-I9rKs7w7C7_LuUhwcg has no new live)
+DUS5L5w3t3U  # 丸沼高原滑雪場 / 標高1400m イエローゴンドラ連絡路  ERROR
+Kg1Q-47xGJQ  # 丸沼高原滑雪場 / 標高1400m イエローコース  ERROR
+DSEesr7uFh8  # 丸沼高原滑雪場 / 標高2000m ロープウェイ山頂駅  ERROR
+0Q2YZBnp7vk  # 丸沼高原滑雪場 / 標高2000m ロープウェイ山頂駅 日光白根山  UNPLAYABLE (channel UCVh1-I9rKs7w7C7_LuUhwcg has no new live)
+UCD8UwLaix3aNfPe7TOU5fRw  # 白馬五龍滑雪場 / とおみ駅  channel has no stream
+UCzz6oY_NeXe8Bt4S3eFBVug  # 白馬五龍滑雪場 / エスカルプラザ玄関  channel has no stream
+UCH6xYUhJnG2srV5kqLgmKZw  # 白馬五龍滑雪場 / 第2駐車場  channel has no stream
+EiBf3-qoA8I  # 鹿島槍滑雪場 家族公園 / 山頂  UNPLAYABLE (channel UCh1csHupXAcvi1erIFJr6QA has no new live)
+bN9Ta7UoOPQ  # 爺 ga 嶽滑雪場 / ゲレンデ（YouTube ライブ）  UNPLAYABLE (channel UCku4SwzWL8LLDFm4f8twlsQ has no new live)
+n23Kln_w9lQ  # 橫手山･澀峠滑雪場 / 横手山山頂ライブカメラ  UNPLAYABLE (channel UCYtOWbcS1F56y5SR7HFmjFg has no new live)
+Ba8mu-3ORa8  # Tangram Ski Circus / ライブカメラ１  UNPLAYABLE (channel UCnO4Bd0YTXkth8dpxVOq1xQ has no new live)
+aA-lYRXMbtQ  # Tangram Ski Circus / 野尻湖テラス  UNPLAYABLE (channel UCnO4Bd0YTXkth8dpxVOq1xQ has no new live)
+IfGSio-njCc  # 八千穗高原滑雪場 / キッズランドライブカメラ  UNPLAYABLE (channel UC7ktQfHR0K-srzbmBbB5iGQ has no new live)
+SB0QLvP-u_A  # 湯之丸滑雪場 / 第2ゲレンデ  UNPLAYABLE (channel UC4wM70p2UUF67Muf3xReGsA has no new live)
+i_iFJXlh3x0  # 湯之丸滑雪場 / 湯の丸高原  UNPLAYABLE (channel UC4wM70p2UUF67Muf3xReGsA has no new live)
+0e8CjLgkqcs  # 車山高原 SKYPARK 滑雪場 / レストランプラザ2階からライブ配信  UNPLAYABLE (channel UCliLy-ZGH4d7UUvorpR0BfA has no new live)
+lKO3ywDrYnM  # 車山高原 SKYPARK 滑雪場 / TOP'Sから山頂方面ライブ配信  UNPLAYABLE (channel UCliLy-ZGH4d7UUvorpR0BfA has no new live)
+RzbvKtGW0b8  # 車山高原 SKYPARK 滑雪場 / TOP'S 360°より山側風景  UNPLAYABLE (channel UCYNE8IeHxrNhkT-TLII9aqw has no new live)
+sIp_c_jlEYY  # 車山高原 SKYPARK 滑雪場 / 山頂より八ヶ岳・富士山方面  UNPLAYABLE (channel UCYNE8IeHxrNhkT-TLII9aqw has no new live)
+6-edkB8mnOY  # NASPA滑雪花園 / Ski Garden Live Stream  UNPLAYABLE (channel UCvYnrsngty17j1zcJhbeQ8g has no new live)
+Yy29LA__ELs  # 八海山滑雪場 / 山頂ライブカメラ  LOGIN_REQUIRED
+EvwdZ9YK7ZU  # 八海山滑雪場 / 山麓BASE CAMPライブカメラ  UNPLAYABLE (channel UC9UHwq2QRrv3R_pVI3cGrKw has no new live)
+_RWzteeHV70  # 夏爾曼火打滑雪場 / ライブ配信  UNPLAYABLE (channel UCjqfz_0iIpGacQFcHhf3KUw has no new live)
+ZqrZHN3jVMM  # 立山山麓滑雪場 / 極楽坂第3ゲレンデ  UNPLAYABLE (channel UC4oiJIlTxN8z_LR2QC6EIVw has no new live)
+-skNU1Z-w68  # 立山山麓滑雪場 / ユートピアゲレンデ  UNPLAYABLE (channel UC0JpXT3OvDGbiuFxgwmK2VQ has no new live)
+pJ0wjHNQUCs  # 立山山麓滑雪場 / らいちょうバレー第4ゲレンデ  UNPLAYABLE (channel UCip32NgjAQ9DJEIphqKitqg has no new live)
+7OIrfZo8kRA  # JAM 福井勝山山岳度假村 / ファンタジー頂上  UNPLAYABLE (channel UCByz2AHAWa4IJrR1Z6iow5g has no new live)
+YNqupMYdvvQ  # Dynaland 滑雪場 / ゲレンデライブカメラ  UNPLAYABLE (channel UCEYqlkNeWxj9PIhA-vzRbrw has no new live)
+I4Sh-uJXUy8  # 高鷲雪上公園 / ライブカメラ  UNPLAYABLE (channel UCcMpmmLMG0XSLDdu7WyheNg has no new live)
+0ZoT5_vjF18  # 蛭野高原滑雪場 / ゲレンデ（YouTube）  UNPLAYABLE (channel UCbu7zpFxtBV8wIZJuKsO6dw has no new live)
+_tc0OVdi0nA  # 鷲岳滑雪場 / ゲレンデ  UNPLAYABLE (channel UClcZlI1n5ZZSqiv4uCtPyhQ has no new live)
+M0iJigDNBhA  # Up Kannabe 滑雪場 / 中央ゲレンデ  UNPLAYABLE (channel UC33wiHCfpoEPOnebgRsBgJQ has no new live)
+EtDoecF07gI  # Hachi 北高原滑雪場 / ハチ北中央ゲレンデ  UNPLAYABLE (channel UC6ulz3duvx3FWmnxbM7xXBQ has no new live)
+ekKxh9GFblM  # Hachi 高原滑雪場 / ハチ中央ゲレンデ  UNPLAYABLE (channel UC6ulz3duvx3FWmnxbM7xXBQ has no new live)
+McNMo1EbRSM  # Chikusa 高原滑雪場 / ライブカメラ  UNPLAYABLE (channel UCzkXmMhjMq_8iaVBUqqWi-w has no new live)
+egXNn-VqG-0  # 琴引森林公園滑雪場 / ライブカメラ  UNPLAYABLE (channel UCZLYAVX1gUnljKqStaWtoPg has no new live)
+NRnwIRFx5pI  # 瑞穂 Highland / レストランビーチカメラ  UNPLAYABLE (channel UCc1lyREzUO_MK3P__nuj_sA has no new live)
+bCDUz3JIbX4  # 瑞穂 Highland / 山頂ビーチコース  UNPLAYABLE (channel UCc1lyREzUO_MK3P__nuj_sA has no new live)
+Uqt2_p4mFkw  # 恐羅漢雪地公園 / 立山ゲレンデ  UNPLAYABLE (channel UCP31tAaN6scBcVAmgf2i1yg has no new live)
+w9lBxqJmQ94  # 恐羅漢雪地公園 / カヤバタゲレンデ山頂  UNPLAYABLE (channel UCP31tAaN6scBcVAmgf2i1yg has no new live)
+XbQHKOFmXhE  # 札幌國際滑雪場 / 山頂  UNPLAYABLE（第一次檢查）
+https://www.kitayatu.jp/live/live1.jpg  # Pilatus 蓼科 / 1  伺服器連不上
+https://www.kitayatu.jp/live/live2.jpg  # Pilatus 蓼科 / 2  伺服器連不上
+https://www.kitayatu.jp/live/live3.jpg  # Pilatus 蓼科 / 3  伺服器連不上
+https://www.kitayatu.jp/live/live4.jpg  # Pilatus 蓼科 / 4  伺服器連不上
