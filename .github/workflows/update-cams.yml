@@ -28,8 +28,11 @@ jobs:
       - name: 重抓 SNOLIO 並建立清單
         run: python3 tools/build_cams.py
 
-      - name: 檢查每支鏡頭（YouTube 有限流，約 30–60 分鐘）
-        # 偵測到被擋或失效數量異常時，腳本會中止且不寫入；這時保留原清單、不讓整個流程失敗
+      - name: 檢查每支鏡頭
+        # YouTube 用 Data API 檢查（repo secret YOUTUBE_API_KEY）；沒設定時會退回抓網頁，在 GitHub 上會被擋成「未知」
+        # 失效數量異常時（exit 2、3）保留原清單、不讓流程失敗；API key 無效或額度用完（exit 4）讓流程失敗以便發現
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
           set +e
           python3 tools/check_live.py | tee check.log
@@ -37,7 +40,7 @@ jobs:
           echo "check_live exit code: $code"
           {
             echo "## 鏡頭檢查結果"
-            grep -E '^[0-9]+ checked|^ABORT' check.log || true
+            grep -E '^YouTube 檢查方式|^[0-9]+ checked|^ABORT' check.log || true
             echo
             echo "<details><summary>失效與未知</summary>"
             echo
