@@ -1,8 +1,8 @@
 // 日本滑雪場即時影像清單（由 tools/build_cams.py 產生）
-// 來源：snolio.ski 繁中鏡頭頁 + steep.jp（2026-12-17 擷取）
+// 來源：snolio.ski 繁中鏡頭頁 + steep.jp（2026-12-18 擷取）
 // 欄位：g 大區、r 地區、s 雪場、n 鏡頭
 // t 類型：yt=YouTube 影片 id、ch=YouTube 頻道（播放頻道目前的直播）、frame=其他直播平台網址 u、img=定時更新照片網址 u（link 為官網）、link=外部連結 u
-window.CAMS_UPDATED = "2026-12-17";
+window.CAMS_UPDATED = "2026-12-18";
 window.CAMS = [
   {"g": "北海道", "r": "札幌・小樽", "s": "小樽天狗山滑雪場", "n": "天狗山山頂", "t": "yt", "id": "4SW9YQI4lXQ"},
   {"g": "北海道", "r": "札幌・小樽", "s": "喜樂樂雪世界", "n": "キロロ ベースエリア", "t": "yt", "id": "q96NwhD6Lrw"},
@@ -34,7 +34,6 @@ window.CAMS = [
   {"g": "北海道", "r": "帶廣・十勝", "s": "薩霍羅滑雪場", "n": "ライブカメラ", "t": "img", "u": "https://sahoro-resort.com/livecam/glive.jpg", "link": "https://sahoro-resort.com/winter/live-camera-24"},
   {"g": "東北", "r": "岩手", "s": "安比高原滑雪場", "n": "安比リゾートセンターより", "t": "frame", "u": "https://skiday.app/OHOe3A27diNSycUrxggs/869223046913016/embed"},
   {"g": "東北", "r": "岩手", "s": "安比高原滑雪場", "n": "安比ゴンドラ山頂駅舎より", "t": "frame", "u": "https://skiday.app/OHOe3A27diNSycUrxggs/869223040348888/embed"},
-  {"g": "東北", "r": "岩手", "s": "安比高原滑雪場", "n": "安比纜車山頂站", "t": "yt", "id": "G5w7mPr5ATg"},
   {"g": "東北", "r": "岩手", "s": "夏油高原滑雪場", "n": "ゲレンデ", "t": "yt", "id": "rxjCkkyyUjs"},
   {"g": "東北", "r": "岩手", "s": "八幡平度假村 帕諾拉馬滑雪場・下倉滑雪場", "n": "LIVE CAMERA パノラマスキー場", "t": "ch", "id": "UCIJILlnhQs_OpQeT2VK910A"},
   {"g": "東北", "r": "岩手", "s": "八幡平度假村 帕諾拉馬滑雪場・下倉滑雪場", "n": "LIVE CAMERA 下倉スキー場", "t": "ch", "id": "UCK-174OXa-6JQCniHJvfdwA"},
