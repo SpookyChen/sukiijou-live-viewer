@@ -68,3 +68,4 @@ rau1bBjJXSY  # Up Kannabe 滑雪場 / 北壁・うえ野平ゲレンデ  stream 
 xFyKET53pXw  # Up Kannabe 滑雪場 / みやの森ゲレンデ  stream ended 2026-02-03 (channel UC33wiHCfpoEPOnebgRsBgJQ has no new live)
 h2Fpyl0_8SI  # Hyper Bowl 東鉢 / ライブカメラ  not embeddable (channel UCrQlAz7jr5UgeNNYFC3dpyg has no new live)
 G5w7mPr5ATg  # 安比高原滑雪場 / 安比纜車山頂站  stream ended 2026-12-17 (channel UCGV0llV5YRkuk7i93y-ZuVA has no new live)
+prhO6TI0MIc  # 龍王滑雪公園 / 滑雪場  stream ended 2026-12-19 (channel UCA33NWdiXsHqJN7HqB46cZg has no new live)
