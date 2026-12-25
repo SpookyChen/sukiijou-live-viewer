@@ -1,8 +1,8 @@
 // 日本滑雪場即時影像清單（由 tools/build_cams.py 產生）
-// 來源：snolio.ski 繁中鏡頭頁 + steep.jp（2026-12-24 擷取）
+// 來源：snolio.ski 繁中鏡頭頁 + steep.jp（2026-12-25 擷取）
 // 欄位：g 大區、r 地區、s 雪場、n 鏡頭
 // t 類型：yt=YouTube 影片 id、ch=YouTube 頻道（播放頻道目前的直播）、frame=其他直播平台網址 u、img=定時更新照片網址 u（link 為官網）、link=外部連結 u
-window.CAMS_UPDATED = "2026-12-24";
+window.CAMS_UPDATED = "2026-12-25";
 window.CAMS = [
   {"g": "北海道", "r": "札幌・小樽", "s": "小樽天狗山滑雪場", "n": "天狗山山頂", "t": "yt", "id": "4SW9YQI4lXQ"},
   {"g": "北海道", "r": "札幌・小樽", "s": "喜樂樂雪世界", "n": "キロロ ベースエリア", "t": "yt", "id": "q96NwhD6Lrw"},
@@ -28,7 +28,6 @@ window.CAMS = [
   {"g": "北海道", "r": "空知・膽振・日高", "s": "Mount Racey 滑雪區", "n": "ゲレンデ（YouTube ライブ）", "t": "yt", "id": "hefKG9ODoEU"},
   {"g": "北海道", "r": "旭川・富良野", "s": "大雪山旭岳纜車", "n": "ライブカメラ", "t": "img", "u": "https://webcam.wakasagroup.com/asahidake_webcam_now.jpg", "link": "https://asahidake.hokkaido.jp/"},
   {"g": "北海道", "r": "旭川・富良野", "s": "Kamui Ski Links", "n": "現在の積雪の様子", "t": "frame", "u": "https://skiday.app/kZqeo91wlEjhcbAFKn7Y/869223046915003/embed"},
-  {"g": "北海道", "r": "旭川・富良野", "s": "大雪山層雲峽黑岳滑雪場", "n": "黒岳ライブカメラ 黒岳山頂方面", "t": "yt", "id": "8ugkF9pct_M"},
   {"g": "北海道", "r": "旭川・富良野", "s": "富良野滑雪場", "n": "富良野ロープウェー山頂", "t": "frame", "u": "https://skiday.app/qjjomrGpZ2icbbkYBQxh/869223040349118/embed"},
   {"g": "北海道", "r": "旭川・富良野", "s": "富良野滑雪場", "n": "富良野ロープウェー山頂積雪計", "t": "frame", "u": "https://skiday.app/qjjomrGpZ2icbbkYBQxh/865036042047983/embed"},
   {"g": "北海道", "r": "帶廣・十勝", "s": "薩霍羅滑雪場", "n": "ライブカメラ", "t": "img", "u": "https://sahoro-resort.com/livecam/glive.jpg", "link": "https://sahoro-resort.com/winter/live-camera-24"},
