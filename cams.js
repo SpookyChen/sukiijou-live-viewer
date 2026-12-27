@@ -1,8 +1,8 @@
 // 日本滑雪場即時影像清單（由 tools/build_cams.py 產生）
-// 來源：snolio.ski 繁中鏡頭頁 + steep.jp（2026-12-25 擷取）
+// 來源：snolio.ski 繁中鏡頭頁 + steep.jp（2026-12-27 擷取）
 // 欄位：g 大區、r 地區、s 雪場、n 鏡頭
 // t 類型：yt=YouTube 影片 id、ch=YouTube 頻道（播放頻道目前的直播）、frame=其他直播平台網址 u、img=定時更新照片網址 u（link 為官網）、link=外部連結 u
-window.CAMS_UPDATED = "2026-12-25";
+window.CAMS_UPDATED = "2026-12-27";
 window.CAMS = [
   {"g": "北海道", "r": "札幌・小樽", "s": "小樽天狗山滑雪場", "n": "天狗山山頂", "t": "yt", "id": "4SW9YQI4lXQ"},
   {"g": "北海道", "r": "札幌・小樽", "s": "喜樂樂雪世界", "n": "キロロ ベースエリア", "t": "yt", "id": "q96NwhD6Lrw"},
@@ -159,7 +159,6 @@ window.CAMS = [
   {"g": "新潟", "r": "湯澤・南魚沼・魚沼", "s": "苗場滑雪場", "n": "ドラゴンドラ山麓付近", "t": "frame", "u": "https://skiday.app/qNZn0zI8wvmOV2CZ3OFY/869223047446750/embed"},
   {"g": "新潟", "r": "湯澤・南魚沼・魚沼", "s": "苗場滑雪場", "n": "田代ロープウェイ山頂駅", "t": "frame", "u": "https://skiday.app/i5tCGq5NoeXiz8wHgPQe/865036047347198/embed"},
   {"g": "新潟", "r": "湯澤・南魚沼・魚沼", "s": "苗場滑雪場", "n": "第1高速リフト沿い（かぐらみつまた）", "t": "frame", "u": "https://skiday.app/i5tCGq5NoeXiz8wHgPQe/865036047347867/embed"},
-  {"g": "新潟", "r": "湯澤・南魚沼・魚沼", "s": "舞子雪地度假村", "n": "ライブカメラ", "t": "frame", "u": "https://skiday.app/46R2YtTNP53wSN7IOLg5/869223046913016/embed"},
   {"g": "新潟", "r": "湯澤・南魚沼・魚沼", "s": "八海山滑雪場", "n": "纜車山頂站", "t": "yt", "id": "WMU0BXqXjuE"},
   {"g": "新潟", "r": "妙高・上越・糸魚川", "s": "赤倉觀光滑雪場", "n": "アカカンライブカメラ", "t": "frame", "u": "https://skiday.app/6vI7BEo6SU4xin7VmWA6/865036045473095/embed"},
   {"g": "新潟", "r": "妙高・上越・糸魚川", "s": "妙高杉之原滑雪場", "n": "杉ノ原ゴンドラ山頂付近", "t": "frame", "u": "https://skiday.app/VRS5F9pI34lRb9HUzLBN/865036047360654/embed"},
