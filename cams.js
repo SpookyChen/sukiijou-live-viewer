@@ -1,8 +1,8 @@
 // 日本滑雪場即時影像清單（由 tools/build_cams.py 產生）
-// 來源：snolio.ski 繁中鏡頭頁 + steep.jp（2026-12-27 擷取）
+// 來源：snolio.ski 繁中鏡頭頁 + steep.jp（2026-12-29 擷取）
 // 欄位：g 大區、r 地區、s 雪場、n 鏡頭
 // t 類型：yt=YouTube 影片 id、ch=YouTube 頻道（播放頻道目前的直播）、frame=其他直播平台網址 u、img=定時更新照片網址 u（link 為官網）、link=外部連結 u
-window.CAMS_UPDATED = "2026-12-27";
+window.CAMS_UPDATED = "2026-12-29";
 window.CAMS = [
   {"g": "北海道", "r": "札幌・小樽", "s": "小樽天狗山滑雪場", "n": "天狗山山頂", "t": "yt", "id": "4SW9YQI4lXQ"},
   {"g": "北海道", "r": "札幌・小樽", "s": "喜樂樂雪世界", "n": "キロロ ベースエリア", "t": "yt", "id": "q96NwhD6Lrw"},
@@ -22,7 +22,6 @@ window.CAMS = [
   {"g": "北海道", "r": "二世谷・留壽都", "s": "新雪谷村滑雪度假區", "n": "Green Leaf", "t": "yt", "id": "WMAL8MGGnRg"},
   {"g": "北海道", "r": "二世谷・留壽都", "s": "新雪谷村滑雪度假區", "n": "ニセコゴンドラ山麓駅舎【水野の沢】", "t": "frame", "u": "https://skiday.app/4T8Pe8KJnFg2Wbgxq8mu/860728064766673/embed"},
   {"g": "北海道", "r": "二世谷・留壽都", "s": "新雪谷村滑雪度假區", "n": "アッパービレッジゴンドラ（降雪計 標高800m付近）", "t": "frame", "u": "https://skiday.app/4T8Pe8KJnFg2Wbgxq8mu/869223047443302/embed"},
-  {"g": "北海道", "r": "二世谷・留壽都", "s": "新雪谷藻岩滑雪場", "n": "鏡頭 1", "t": "yt", "id": "SxplboqEXb4"},
   {"g": "北海道", "r": "二世谷・留壽都", "s": "新雪谷藻岩滑雪場", "n": "鏡頭 2", "t": "yt", "id": "nZ0cCQpWPqk"},
   {"g": "北海道", "r": "二世谷・留壽都", "s": "留壽都度假村", "n": "ウエストMt.", "t": "link", "u": "https://rusutsu.com/live-mountain-cams/"},
   {"g": "北海道", "r": "空知・膽振・日高", "s": "Mount Racey 滑雪區", "n": "ゲレンデ（YouTube ライブ）", "t": "yt", "id": "hefKG9ODoEU"},
