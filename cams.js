@@ -1,8 +1,8 @@
 // 日本滑雪場即時影像清單（由 tools/build_cams.py 產生）
-// 來源：snolio.ski 繁中鏡頭頁 + steep.jp（2026-12-29 擷取）
+// 來源：snolio.ski 繁中鏡頭頁 + steep.jp（2027-01-01 擷取）
 // 欄位：g 大區、r 地區、s 雪場、n 鏡頭
 // t 類型：yt=YouTube 影片 id、ch=YouTube 頻道（播放頻道目前的直播）、frame=其他直播平台網址 u、img=定時更新照片網址 u（link 為官網）、link=外部連結 u
-window.CAMS_UPDATED = "2026-12-29";
+window.CAMS_UPDATED = "2027-01-01";
 window.CAMS = [
   {"g": "北海道", "r": "札幌・小樽", "s": "小樽天狗山滑雪場", "n": "天狗山山頂", "t": "yt", "id": "4SW9YQI4lXQ"},
   {"g": "北海道", "r": "札幌・小樽", "s": "喜樂樂雪世界", "n": "キロロ ベースエリア", "t": "yt", "id": "q96NwhD6Lrw"},
@@ -43,7 +43,7 @@ window.CAMS = [
   {"g": "東北", "r": "山形", "s": "藏王溫泉滑雪場", "n": "上の台ゲレンデ", "t": "yt", "id": "D4YiBKIsZVA"},
   {"g": "東北", "r": "山形", "s": "藏王溫泉滑雪場", "n": "蔵王サンライズゲレンデ", "t": "yt", "id": "G-wKM6Dw3kA"},
   {"g": "東北", "r": "山形", "s": "藏王溫泉滑雪場", "n": "中央ゲレンデ", "t": "yt", "id": "416KwGEjTK4"},
-  {"g": "東北", "r": "山形", "s": "藏王溫泉滑雪場", "n": "横倉ゲレンデ", "t": "yt", "id": "RHfXwQ-rF24"},
+  {"g": "東北", "r": "山形", "s": "藏王溫泉滑雪場", "n": "横倉ゲレンデ", "t": "yt", "id": "vdtv6XdAyr0"},
   {"g": "東北", "r": "山形", "s": "藏王溫泉滑雪場", "n": "樹氷高原駅舎（山頂線のりば）", "t": "yt", "id": "rpHUbj-7pR0"},
   {"g": "東北", "r": "山形", "s": "藏王溫泉滑雪場", "n": "上の台第一駐車場", "t": "yt", "id": "DnrgCsF1nAM"},
   {"g": "東北", "r": "山形", "s": "藏王溫泉滑雪場", "n": "中央ロープウェイ第一駐車場", "t": "yt", "id": "1vhtYFrjxBw"},
@@ -87,7 +87,6 @@ window.CAMS = [
   {"g": "白馬", "r": "白馬", "s": "白馬乘鞍溫泉滑雪場", "n": "若栗中央ゲレンデ（小谷村）", "t": "img", "u": "https://livecam-web.vill.otari.nagano.jp/pics/recent/norikuraL.jpg", "link": "https://info-otari.jp/live/"},
   {"g": "白馬", "r": "白馬", "s": "白馬五龍滑雪場", "n": "アルプス平 北側", "t": "ch", "id": "UCaxSXvF5O-XKvSg7Pl4I2Mg"},
   {"g": "白馬", "r": "白馬", "s": "白馬五龍滑雪場", "n": "アルプス平 西側", "t": "ch", "id": "UCocS0Dd0oOsHEksHqxkFtmQ"},
-  {"g": "白馬", "r": "白馬", "s": "白馬五龍滑雪場", "n": "第 2 停車場", "t": "yt", "id": "SOUN3HgDiSU"},
   {"g": "白馬", "r": "白馬", "s": "白馬五龍滑雪場", "n": "Escal Plaza 入口", "t": "yt", "id": "A9Ppm0hZ9js"},
   {"g": "白馬", "r": "白馬", "s": "白馬五龍滑雪場", "n": "纜車登美站", "t": "yt", "id": "Bvd_ywu_GXo"},
   {"g": "白馬", "r": "白馬", "s": "鹿島槍滑雪場 家族公園", "n": "中央ゲレンデ", "t": "yt", "id": "4F0Y_9SO3-0"},
