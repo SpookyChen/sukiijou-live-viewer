@@ -1,8 +1,8 @@
 // 日本滑雪場即時影像清單（由 tools/build_cams.py 產生）
-// 來源：snolio.ski 繁中鏡頭頁 + steep.jp（2027-01-01 擷取）
+// 來源：snolio.ski 繁中鏡頭頁 + steep.jp（2027-01-02 擷取）
 // 欄位：g 大區、r 地區、s 雪場、n 鏡頭
 // t 類型：yt=YouTube 影片 id、ch=YouTube 頻道（播放頻道目前的直播）、frame=其他直播平台網址 u、img=定時更新照片網址 u（link 為官網）、link=外部連結 u
-window.CAMS_UPDATED = "2027-01-01";
+window.CAMS_UPDATED = "2027-01-02";
 window.CAMS = [
   {"g": "北海道", "r": "札幌・小樽", "s": "小樽天狗山滑雪場", "n": "天狗山山頂", "t": "yt", "id": "4SW9YQI4lXQ"},
   {"g": "北海道", "r": "札幌・小樽", "s": "喜樂樂雪世界", "n": "キロロ ベースエリア", "t": "yt", "id": "q96NwhD6Lrw"},
@@ -87,7 +87,6 @@ window.CAMS = [
   {"g": "白馬", "r": "白馬", "s": "白馬乘鞍溫泉滑雪場", "n": "若栗中央ゲレンデ（小谷村）", "t": "img", "u": "https://livecam-web.vill.otari.nagano.jp/pics/recent/norikuraL.jpg", "link": "https://info-otari.jp/live/"},
   {"g": "白馬", "r": "白馬", "s": "白馬五龍滑雪場", "n": "アルプス平 北側", "t": "ch", "id": "UCaxSXvF5O-XKvSg7Pl4I2Mg"},
   {"g": "白馬", "r": "白馬", "s": "白馬五龍滑雪場", "n": "アルプス平 西側", "t": "ch", "id": "UCocS0Dd0oOsHEksHqxkFtmQ"},
-  {"g": "白馬", "r": "白馬", "s": "白馬五龍滑雪場", "n": "Escal Plaza 入口", "t": "yt", "id": "A9Ppm0hZ9js"},
   {"g": "白馬", "r": "白馬", "s": "白馬五龍滑雪場", "n": "纜車登美站", "t": "yt", "id": "Bvd_ywu_GXo"},
   {"g": "白馬", "r": "白馬", "s": "鹿島槍滑雪場 家族公園", "n": "中央ゲレンデ", "t": "yt", "id": "4F0Y_9SO3-0"},
   {"g": "白馬", "r": "白馬", "s": "栂池高原滑雪場", "n": "ゴンドラリフト山頂（栂の森駅）標高1,580m", "t": "frame", "u": "https://skiday.app/Y2oE7beX4q7UrkXyQIx9/ie9KVgBJ5G9R1jlmtfxp/embed"},
